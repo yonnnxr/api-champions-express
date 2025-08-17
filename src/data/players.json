@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "name": "Neymar Jr.",
+        "club": "Al Hilal",
+        "nationality": "Brasil",
+        "position": "Atacante",
+        "statistics": {
+            "appearances": 520,
+            "goals": 331,
+            "assists": 202
+        }
+    },
+    {
+        "id": 2,
+        "name": "Lionel Messi",
+        "club": "Inter Miami",
+        "nationality": "Argentina",
+        "position": "Atacante",
+        "statistics": {
+            "appearances": 882,
+            "goals": 734,
+            "assists": 350
+        }
+    },
+    {
+        "id": 3,
+        "name": "Cristiano Ronaldo",
+        "club": "Al Nassr",
+        "nationality": "Portugal",
+        "position": "Atacante",
+        "statistics": {
+            "appearances": 1190,
+            "goals": 857,
+            "assists": 250
+        }
+    },
+    {
+        "id": 4,
+        "name": "Kylian Mbappé",
+        "club": "Paris Saint-Germain",
+        "nationality": "França",
+        "position": "Atacante",
+        "statistics": {
+            "appearances": 350,
+            "goals": 250,
+            "assists": 110
+        }
+    },
+    {
+        "id": 5,
+        "name": "Mohamed Salah",
+        "club": "Liverpool",
+        "nationality": "Egito",
+        "position": "Atacante",
+        "statistics": {
+            "appearances": 600,
+            "goals": 300,
+            "assists": 150
+        }
+    },
+    {
+        "id": 6,
+        "name": "Harry Kane",
+        "club": "Bayern de Munique",
+        "nationality": "Inglaterra",
+        "position": "Atacante",
+        "statistics": {
+            "appearances": 500,
+            "goals": 320,
+            "assists": 80
+        }
+    },
+    {
+        "id": 7,
+        "name": "Erling Haaland",
+        "club": "Manchester City",
+        "nationality": "Noruega",
+        "position": "Atacante",
+        "statistics": {
+            "appearances": 250,
+            "goals": 200,
+            "assists": 40
+        }
+    },
+    {
+        "id": 8,
+        "name": "Kevin De Bruyne",
+        "club": "Manchester City",
+        "nationality": "Bélgica",
+        "position": "Meio-campista",
+        "statistics": {
+            "appearances": 650,
+            "goals": 120,
+            "assists": 250
+        }
+    },
+    {
+        "id": 9,
+        "name": "Virgil van Dijk",
+        "club": "Liverpool",
+        "nationality": "Holanda",
+        "position": "Zagueiro",
+        "statistics": {
+            "appearances": 450,
+            "goals": 40,
+            "assists": 15
+        }
+    },
+    {
+        "id": 10,
+        "name": "Luka Modrić",
+        "club": "Real Madrid",
+        "nationality": "Croácia",
+        "position": "Meio-campista",
+        "statistics": {
+            "appearances": 800,
+            "goals": 70,
+            "assists": 120
+        }
+    }
+]

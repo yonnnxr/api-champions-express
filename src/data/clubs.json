@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Al Hilal",
+        "country": "Arábia Saudita"
+    },
+    {
+        "id": 2,
+        "name": "Inter Miami",
+        "country": "Estados Unidos"
+    },
+    {
+        "id": 3,
+        "name": "Manchester City",
+        "country": "Inglaterra"
+    },
+    {
+        "id": 4,
+        "name": "Real Madrid",
+        "country": "Espanha"
+    },
+    {
+        "id": 5,
+        "name": "Liverpool",
+        "country": "Inglaterra"
+    },
+    {
+        "id": 6,
+        "name": "Paris Saint-Germain",
+        "country": "França"
+    },
+    {
+        "id": 7,
+        "name": "Barcelona",
+        "country": "Espanha"
+    },
+    {
+        "id": 8,
+        "name": "Bayern de Munique",
+        "country": "Alemanha"
+    },
+    {
+        "id": 9,
+        "name": "Juventus",
+        "country": "Itália"
+    },
+    {
+        "id": 10,
+        "name": "Chelsea",
+        "country": "Inglaterra"
+    }
+]
